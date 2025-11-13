@@ -1,4 +1,6 @@
 <?php
 
-$text = 'Hi, World';
+$text = 'Hi, mu';
 echo $text;
+
+// Some comment

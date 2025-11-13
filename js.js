@@ -5,7 +5,7 @@
  * @returns {Promise<Array<object>>} A promise that resolves to an array of user data objects,
  */
 export async function fetchUserData() {
-    const token = 'ffdfsfsdfdsfsd';
+    const token = 'this_is good token';
     const response = await fetch(
         `${BASE_URL}/CyberHULLProjects/hs/portal/user?user_token=${token}`,
         { headers: { 'Ch-User-Token': token } }
