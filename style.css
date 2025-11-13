@@ -29,3 +29,15 @@ body.dark-theme .form-check-label {
     background-color: #1e1e1e;
     border-color: #333;
 }
+
+/* Dark mode overrides */
+body.dark-theme {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+/* Dark mode overrides */
+body.dark-theme {
+    background-color: #121212;
+    color: #e0e0e0;
+}
